@@ -55,23 +55,19 @@ Gate 1 (Intent)   : TF-IDF (1,2) → Linear SVM terkalibrasi (vs NB, LogReg, Maj
 Gate 2 (Segment)  : K-Means k-means++ (K=2..7) → pilih K (Silhouette) → cek elbow & ARI
                     → pemetaan persona (Hungarian matching ke anchor) → profil median & aksi
                           │
-Presentation      : Streamlit dashboard · 9 grafik evaluasi · CSV artefak · metrics.json
+Presentation      : Streamlit dashboard · 10 grafik (9 evaluasi + 1 persiapan data) · CSV artefak · metrics.json
 ```
 
 Modul kode:
 
-| Modul | Tanggung jawab |
+| Notebook | Tanggung jawab |
 |---|---|
-| `src/config.py` | Path, konstanta, distribusi kelas, daftar fitur, anchor & metadata persona, frasa ambigu, routing, target KPI, seed |
-| `src/data_generation.py` | Generator 4 dataset + shadow non-sales, template per kelas, template tumpang-tindih, noise anotasi, injeksi NaN |
-| `src/data_validation.py` | 34 check validasi skema, tipe data, integritas relasi, nilai, proporsi |
-| `src/preprocessing.py` | `normalize_text`, loader kamus slang, `Log1pTransformer`, pipeline numerik, imputasi median |
-| `src/intent_model.py` | Split by contact, builder vektor & model, scoring, pemilihan ambang gate, inferensi, frame prediksi |
-| `src/segmentation.py` | Evaluasi K, elbow, pemilihan K, K-Means final, pemetaan persona, profil, benchmark RFM |
-| `src/reporting.py` | Pembuatan 9 grafik PNG |
-| `src/experiments.py` | Orkestrasi Eksperimen A/B/C, penyimpanan model & artefak, ringkasan KPI |
-| `src/pipeline.py` | CLI (`generate-data`, `validate`, `run-all`) |
-| `app/streamlit_app.py` | Dashboard 5 halaman |
+| `notebooks/00_modul_pipeline.ipynb` | Sumber kode inti (pengganti `src/*.py`): konfigurasi, generator data, validasi, preprocessing, model intent, segmentasi, reporting, orkestrasi eksperimen |
+| `notebooks/01_data_preparation.ipynb` | Laporan & eksekusi persiapan data: generate dataset, distribusi, kualitas fitur, validasi 34 check, grafik `dataset_overview.png` |
+| `notebooks/02_pemrosesan_dan_pemodelan.ipynb` | Demo preprocessing teks, eksekusi `run_all()` (Eksperimen A/B/C), artefak, model, grafik |
+| `notebooks/03_evaluasi_dan_laporan.ipynb` | Laporan lengkap hasil eksperimen, KPI, tabel, seluruh grafik, kesimpulan |
+| `notebooks/04_validasi_dan_pengujian.ipynb` | Pengujian otomatis (pengganti pytest): 4 unit test preprocessing + 6 test integrasi pipeline |
+| `notebooks/dashboard_streamlit.ipynb` | Sumber kode dashboard Streamlit 5 halaman; dieksekusi via `make dashboard` |
 
 ---
 
@@ -183,7 +179,7 @@ Pipeline di-fit sekali pada seluruh 586 kontak sales (Eksperimen B) dan dipakai 
 
 - `artifacts/metrics.json` — seluruh metrik A/B/C, gate, KPI.
 - CSV: `model_comparison.csv`, `intent_predictions_test.csv`, `hard_test_predictions.csv`, `ambiguous_predictions.csv`, `review_queue.csv`, `k_evaluation.csv`, `cluster_profiles.csv`, `contact_segments.csv`, `rfm_contingency.csv`, `experiment_c_contacts.csv`, `experiment_c_share.csv`, `validation_report.json`.
-- 9 grafik PNG di `artifacts/figures/`.
+- 10 grafik PNG di `artifacts/figures/` (9 grafik evaluasi + `dataset_overview.png`).
 - Model tersimpan: `intent_model.joblib`, `segmentation_model.joblib`.
 - Dashboard Streamlit 5 halaman (lihat Bagian 8).
 
@@ -309,10 +305,10 @@ Interpretasi: karena segmentasi hanya dijalankan pada subset uji yang diprediksi
 
 ## 7. Pengujian
 
-`make test` (atau `conda run -n whatsapp-crm-dm python -m pytest -q`) menjalankan 10 test:
+`make test` menjalankan `notebooks/04_validasi_dan_pengujian.ipynb` (pengganti pytest) yang berisi 10 kelompok assertion:
 
-- `tests/test_preprocessing.py` (4 test): case folding, tanda baca, spasi; pemetaan slang/abreviasi; normalisasi istilah domain (loker, magang, invoice, WA); URL/email dan input kosong/`None`.
-- `tests/test_pipeline_outputs.py` (6 test): kontrak & validasi dataset; KPI dan pemilihan K (K = 4, elbow = 4); bundle & inferensi model (termasuk contoh ambigu masuk review manual); bundle segmentasi, 4 persona unik, jumlah & proporsi kontak; pipeline numerik dan label RFM; keberadaan seluruh artefak & 9 grafik serta flag rate gate ≥ 80%.
+- **4 unit test preprocessing teks**: case folding, tanda baca, spasi; pemetaan slang/abreviasi; normalisasi istilah domain (loker, magang, invoice, WA); URL/email dan input kosong/`None`.
+- **6 test integrasi pipeline**: kontrak & validasi dataset; KPI dan pemilihan K (K = 4, elbow = 4); bundle & inferensi model (termasuk contoh ambigu masuk review manual); bundle segmentasi, 4 persona unik, jumlah & proporsi kontak; pipeline numerik dan label RFM; keberadaan seluruh artefak & 10 grafik serta flag rate gate ≥ 80%.
 
 Selain itu, dashboard diverifikasi dengan `streamlit.testing.v1.AppTest`: seluruh 5 halaman dirender tanpa exception, termasuk interaksi input teks ambigu yang memunculkan peringatan review manual.
 
@@ -320,7 +316,7 @@ Selain itu, dashboard diverifikasi dengan `streamlit.testing.v1.AppTest`: seluru
 
 ## 8. Dashboard Streamlit
 
-Jalankan: `make dashboard` atau `conda run -n whatsapp-crm-dm streamlit run app/streamlit_app.py` (root proyek). Dashboard memuat artefak via cache (`joblib`, JSON, CSV) dan menampilkan pesan panduan bila artefak belum ada.
+Jalankan: `make dashboard` (root proyek). Target ini mengekstrak sel kode `notebooks/dashboard_streamlit.ipynb` ke skrip sementara lalu menjalankan Streamlit. Dashboard memuat artefak via cache (`joblib`, JSON, CSV) dan menampilkan pesan panduan bila artefak belum ada.
 
 | Halaman | Fitur utama |
 |---|---|
@@ -374,16 +370,16 @@ Tersedia pula halaman **Panduan Penggunaan untuk Praktik Presentasi** sebagai ro
 Prasyarat: Miniconda/conda tersedia di `PATH`. Proyek memakai conda environment `whatsapp-crm-dm` (Python 3.11, `conda-forge`); tidak menggunakan `.venv`.
 
 ```bash
-make            # satu perintah: setup conda env → pipeline → test → dashboard
+make            # satu perintah: setup conda env → pipeline notebook → test → dashboard
 ```
 
 Atau target terpisah:
 
 ```bash
 make setup      # buat conda env + pasang requirements.txt bila belum ada
-make pipeline   # validasi → A/B/C → artefak & grafik
-make test       # 10 test pytest
-make dashboard  # dashboard Streamlit
+make pipeline   # execute notebook 00 → 01 → 02 → 03: data → eksperimen → laporan
+make test       # notebook 04: 10 kelompok test otomatis
+make dashboard  # ekstrak & jalankan dashboard Streamlit dari notebook
 ```
 
-Nama environment dapat diganti dengan `make CONDA_ENV=nama_lain`. Semua seed tetap (`RANDOM_SEED = 42`; seed ARI 42–51), sehingga hasil deterministik. Exit code `run-all` non-zero bila ada KPI yang gagal.
+Nama environment dapat diganti dengan `make CONDA_ENV=nama_lain`. Semua seed tetap (`RANDOM_SEED = 42`; seed ARI 42–51), sehingga hasil deterministik. Eksekusi notebook pipeline (nbconvert) berhenti dengan exit code non-zero bila ada sel/assertion yang gagal.
