@@ -1,0 +1,646 @@
+{
+  "generated_at": "2026-12-23T19:18:40",
+  "architecture_reference_date": "2026-03-31 23:59:59",
+  "dataset": {
+    "n_sessions": 3000,
+    "n_contacts": 1460,
+    "n_sales_contacts": 586,
+    "n_ambiguous": 80,
+    "n_hard_test": 40,
+    "class_distribution": {
+      "sales": 0.4,
+      "general": 0.28,
+      "loker": 0.17,
+      "magang": 0.15
+    },
+    "class_counts": {
+      "sales": 1200,
+      "general": 840,
+      "loker": 510,
+      "magang": 450
+    },
+    "feature_display": {
+      "incoming_msgs": "Jumlah Pesan Masuk",
+      "outgoing_msgs": "Jumlah Pesan Keluar",
+      "follow_up_count": "Jumlah Follow-up",
+      "response_rate": "Tingkat Respons",
+      "active_days": "Jumlah Hari Aktif",
+      "days_since_last_interaction": "Hari Sejak Interaksi Terakhir"
+    },
+    "validation": {
+      "passed": true,
+      "passed_checks": 34,
+      "total_checks": 34
+    }
+  },
+  "experiment_a": {
+    "split": {
+      "seed": 42,
+      "n_contacts_total": 1460,
+      "n_train_contacts": 1022,
+      "n_val_contacts": 219,
+      "n_test_contacts": 219,
+      "n_train_sessions": 2091,
+      "n_val_sessions": 456,
+      "n_test_sessions": 453,
+      "train_class_distribution": {
+        "sales": 0.3955,
+        "general": 0.2836,
+        "loker": 0.1717,
+        "magang": 0.1492
+      },
+      "val_class_distribution": {
+        "sales": 0.4123,
+        "general": 0.2675,
+        "loker": 0.1645,
+        "magang": 0.1557
+      },
+      "test_class_distribution": {
+        "sales": 0.4084,
+        "general": 0.2759,
+        "loker": 0.1678,
+        "magang": 0.1479
+      }
+    },
+    "model_comparison": {
+      "Majority Baseline": {
+        "val": {
+          "accuracy": 0.41228070175438597,
+          "macro_f1": 0.14596273291925466,
+          "weighted_f1": 0.2407104718317533,
+          "recall_sales": 1.0,
+          "precision_sales": 0.41228070175438597,
+          "f1_sales": 0.5838509316770186
+        },
+        "test": {
+          "accuracy": 0.4083885209713024,
+          "macro_f1": 0.14498432601880878,
+          "weighted_f1": 0.23683973786736975,
+          "recall_sales": 1.0,
+          "precision_sales": 0.4083885209713024,
+          "f1_sales": 0.5799373040752351
+        },
+        "hard_test": {
+          "accuracy": 0.25,
+          "macro_f1": 0.1,
+          "weighted_f1": 0.1,
+          "recall_sales": 1.0,
+          "precision_sales": 0.25,
+          "f1_sales": 0.4
+        }
+      },
+      "Multinomial Naive Bayes": {
+        "val": {
+          "accuracy": 0.9649122807017544,
+          "macro_f1": 0.9623574755551545,
+          "weighted_f1": 0.9657315235867359,
+          "recall_sales": 0.9574468085106383,
+          "precision_sales": 0.9836065573770492,
+          "f1_sales": 0.9703504043126685
+        },
+        "test": {
+          "accuracy": 0.9580573951434879,
+          "macro_f1": 0.9544983481682554,
+          "weighted_f1": 0.9583192922641524,
+          "recall_sales": 0.9513513513513514,
+          "precision_sales": 0.9777777777777777,
+          "f1_sales": 0.9643835616438357
+        },
+        "hard_test": {
+          "accuracy": 0.975,
+          "macro_f1": 0.9749373433583959,
+          "weighted_f1": 0.974937343358396,
+          "recall_sales": 1.0,
+          "precision_sales": 1.0,
+          "f1_sales": 1.0
+        }
+      },
+      "Logistic Regression": {
+        "val": {
+          "accuracy": 0.956140350877193,
+          "macro_f1": 0.9540640859477125,
+          "weighted_f1": 0.9574943718763885,
+          "recall_sales": 0.9361702127659575,
+          "precision_sales": 0.9832402234636871,
+          "f1_sales": 0.9591280653950953
+        },
+        "test": {
+          "accuracy": 0.9536423841059603,
+          "macro_f1": 0.9502775500893625,
+          "weighted_f1": 0.9541138550311138,
+          "recall_sales": 0.9405405405405406,
+          "precision_sales": 0.9775280898876404,
+          "f1_sales": 0.9586776859504132
+        },
+        "hard_test": {
+          "accuracy": 0.975,
+          "macro_f1": 0.974937343358396,
+          "weighted_f1": 0.974937343358396,
+          "recall_sales": 1.0,
+          "precision_sales": 0.9090909090909091,
+          "f1_sales": 0.9523809523809523
+        }
+      },
+      "Linear SVM": {
+        "val": {
+          "accuracy": 0.9649122807017544,
+          "macro_f1": 0.9623574755551545,
+          "weighted_f1": 0.9657315235867359,
+          "recall_sales": 0.9574468085106383,
+          "precision_sales": 0.9836065573770492,
+          "f1_sales": 0.9703504043126685
+        },
+        "test": {
+          "accuracy": 0.9580573951434879,
+          "macro_f1": 0.9544983481682554,
+          "weighted_f1": 0.9583192922641524,
+          "recall_sales": 0.9513513513513514,
+          "precision_sales": 0.9777777777777777,
+          "f1_sales": 0.9643835616438357
+        },
+        "hard_test": {
+          "accuracy": 0.975,
+          "macro_f1": 0.974937343358396,
+          "weighted_f1": 0.974937343358396,
+          "recall_sales": 1.0,
+          "precision_sales": 0.9090909090909091,
+          "f1_sales": 0.9523809523809523
+        }
+      }
+    },
+    "best_model": "Linear SVM",
+    "selected_model_test": {
+      "accuracy": 0.9580573951434879,
+      "macro_f1": 0.9544983481682554,
+      "weighted_f1": 0.9583192922641524,
+      "recall_sales": 0.9513513513513514,
+      "precision_sales": 0.9777777777777777,
+      "f1_sales": 0.9643835616438357
+    },
+    "selected_model_test_per_class": {
+      "sales": {
+        "precision": 0.9777777777777777,
+        "recall": 0.9513513513513514,
+        "f1": 0.9643835616438357,
+        "support": 185
+      },
+      "loker": {
+        "precision": 0.8607594936708861,
+        "recall": 0.8947368421052632,
+        "f1": 0.8774193548387097,
+        "support": 76
+      },
+      "magang": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 67
+      },
+      "general": {
+        "precision": 0.968503937007874,
+        "recall": 0.984,
+        "f1": 0.9761904761904762,
+        "support": 125
+      }
+    },
+    "selected_model_test_confusion_matrix": [
+      [
+        176,
+        9,
+        0,
+        0
+      ],
+      [
+        4,
+        68,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        67,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        123
+      ]
+    ],
+    "selected_model_hard_test": {
+      "accuracy": 0.975,
+      "macro_f1": 0.974937343358396,
+      "weighted_f1": 0.974937343358396,
+      "recall_sales": 1.0,
+      "precision_sales": 0.9090909090909091,
+      "f1_sales": 0.9523809523809523
+    },
+    "selected_model_hard_test_per_class": {
+      "sales": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1": 0.9523809523809523,
+        "support": 10
+      },
+      "loker": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9473684210526315,
+        "support": 10
+      },
+      "magang": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "general": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      }
+    },
+    "selected_model_hard_test_confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10
+      ]
+    ],
+    "selected_model_hard_test_report_text": "              precision    recall  f1-score   support\n\n       sales      0.909     1.000     0.952        10\n       loker      1.000     0.900     0.947        10\n      magang      1.000     1.000     1.000        10\n     general      1.000     1.000     1.000        10\n\n    accuracy                          0.975        40\n   macro avg      0.977     0.975     0.975        40\nweighted avg      0.977     0.975     0.975        40\n",
+    "kpi": {
+      "macro_f1_target": 0.8,
+      "sales_recall_target": 0.85,
+      "macro_f1_hard_test": 0.974937343358396,
+      "sales_recall_hard_test": 1.0,
+      "passed": true
+    },
+    "ambiguity_gate": {
+      "margin_threshold": 0.6,
+      "n_lexicon_phrases": 46,
+      "ambiguous_dataset": {
+        "n_samples": 80,
+        "flagged_total": 80,
+        "flag_rate": 1.0,
+        "flagged_by_margin": 4,
+        "flagged_by_lexicon": 80,
+        "raw_model_accuracy": 1.0,
+        "raw_macro_f1": 1.0
+      },
+      "test_split": {
+        "n_samples": 453,
+        "false_flag_rate": 0.17218543046357615,
+        "flagged_by_margin": 2,
+        "flagged_by_lexicon": 76,
+        "coverage_auto": 0.8278145695364238,
+        "accuracy_after_gate": 0.9653333333333334
+      },
+      "val_split": {
+        "n_samples": 456,
+        "false_flag_rate": 0.19736842105263158,
+        "flagged_by_margin": 7,
+        "flagged_by_lexicon": 84
+      },
+      "threshold_selection": {
+        "threshold": 0.6,
+        "youden_j": 0.175,
+        "margin_only_flag_rate_ambiguous": 0.05,
+        "margin_only_false_flag_rate_clear": 0.015350877192982455
+      }
+    },
+    "n_review_queue": 158,
+    "n_tfidf_features": 2545
+  },
+  "ambiguity_gate": {
+    "margin_threshold": 0.6,
+    "n_lexicon_phrases": 46,
+    "ambiguous_dataset": {
+      "n_samples": 80,
+      "flagged_total": 80,
+      "flag_rate": 1.0,
+      "flagged_by_margin": 4,
+      "flagged_by_lexicon": 80,
+      "raw_model_accuracy": 1.0,
+      "raw_macro_f1": 1.0
+    },
+    "test_split": {
+      "n_samples": 453,
+      "false_flag_rate": 0.17218543046357615,
+      "flagged_by_margin": 2,
+      "flagged_by_lexicon": 76,
+      "coverage_auto": 0.8278145695364238,
+      "accuracy_after_gate": 0.9653333333333334
+    },
+    "val_split": {
+      "n_samples": 456,
+      "false_flag_rate": 0.19736842105263158,
+      "flagged_by_margin": 7,
+      "flagged_by_lexicon": 84
+    },
+    "threshold_selection": {
+      "threshold": 0.6,
+      "youden_j": 0.175,
+      "margin_only_flag_rate_ambiguous": 0.05,
+      "margin_only_false_flag_rate_clear": 0.015350877192982455
+    }
+  },
+  "experiment_b": {
+    "n_contacts": 586,
+    "selected_k": 4,
+    "elbow_k": 4,
+    "silhouette": 0.6188156084522837,
+    "ari_stability_mean": 1.0,
+    "ari_stability_min": 1.0,
+    "k_evaluation": [
+      {
+        "k": 2,
+        "inertia": 1586.1612578582808,
+        "silhouette": 0.5863126217418453,
+        "ari_mean": 1.0,
+        "ari_min": 1.0,
+        "ari_std": 0.0,
+        "n_seeds": 10
+      },
+      {
+        "k": 3,
+        "inertia": 855.5260112721944,
+        "silhouette": 0.5435512752140743,
+        "ari_mean": 1.0,
+        "ari_min": 1.0,
+        "ari_std": 0.0,
+        "n_seeds": 10
+      },
+      {
+        "k": 4,
+        "inertia": 428.30636073666824,
+        "silhouette": 0.6188156084522837,
+        "ari_mean": 1.0,
+        "ari_min": 1.0,
+        "ari_std": 0.0,
+        "n_seeds": 10
+      },
+      {
+        "k": 5,
+        "inertia": 391.12632474391523,
+        "silhouette": 0.5524808286131886,
+        "ari_mean": 0.983990211103648,
+        "ari_min": 0.9653856611665129,
+        "ari_std": 0.009243224519705558,
+        "n_seeds": 10
+      },
+      {
+        "k": 6,
+        "inertia": 362.18249201189036,
+        "silhouette": 0.4527662456270688,
+        "ari_mean": 0.911928994329652,
+        "ari_min": 0.8541173238734826,
+        "ari_std": 0.05123009288056284,
+        "n_seeds": 10
+      },
+      {
+        "k": 7,
+        "inertia": 337.86699963374963,
+        "silhouette": 0.45621050737857505,
+        "ari_mean": 0.8831645056028777,
+        "ari_min": 0.6794033823308968,
+        "ari_std": 0.09460449386809477,
+        "n_seeds": 10
+      }
+    ],
+    "cluster_to_persona": {
+      "0": "Dormant / Inactive",
+      "1": "High-Engagement / Fresh Lead",
+      "2": "Moderate-Engagement",
+      "3": "High Outreach, Low Response"
+    },
+    "cluster_profiles": [
+      {
+        "cluster": 1,
+        "persona": "High-Engagement / Fresh Lead",
+        "n_contacts": 161,
+        "share": 0.27474402730375425,
+        "incoming_msgs": 56.0,
+        "outgoing_msgs": 46.0,
+        "follow_up_count": 6.0,
+        "response_rate": 0.869,
+        "active_days": 22.0,
+        "days_since_last_interaction": 3.0,
+        "priority": "P1",
+        "priority_label": "P1 - Follow-up Segera",
+        "action": "Hubungi hari ini melalui pesan personal, kirim penawaran/katalog terbaru, dan arahkan langsung ke langkah closing.",
+        "reason": "Aktivitas masif, respons tinggi, dan interaksi sangat mutakhir."
+      },
+      {
+        "cluster": 2,
+        "persona": "Moderate-Engagement",
+        "n_contacts": 198,
+        "share": 0.3378839590443686,
+        "incoming_msgs": 22.0,
+        "outgoing_msgs": 20.0,
+        "follow_up_count": 4.0,
+        "response_rate": 0.621,
+        "active_days": 12.0,
+        "days_since_last_interaction": 9.0,
+        "priority": "P2",
+        "priority_label": "P2 - Nurturing Terjadwal",
+        "action": "Jadwalkan follow-up setiap 2-3 hari, kirim konten edukasi atau promo, dan tawarkan bundling untuk meningkatkan nilai transaksi.",
+        "reason": "Interaksi berkala dan stabil dengan respons moderat."
+      },
+      {
+        "cluster": 3,
+        "persona": "High Outreach, Low Response",
+        "n_contacts": 125,
+        "share": 0.21331058020477817,
+        "incoming_msgs": 7.0,
+        "outgoing_msgs": 51.0,
+        "follow_up_count": 11.0,
+        "response_rate": 0.1755,
+        "active_days": 8.0,
+        "days_since_last_interaction": 10.0,
+        "priority": "P3",
+        "priority_label": "P3 - Optimasi Pesan",
+        "action": "Kurangi frekuensi broadcast, ganti dengan pendekatan personal, dan evaluasi hambatan yang membuat kontak jarang merespons.",
+        "reason": "Tim CS sangat aktif menghubungi, tetapi respons kontak rendah."
+      },
+      {
+        "cluster": 0,
+        "persona": "Dormant / Inactive",
+        "n_contacts": 102,
+        "share": 0.17406143344709898,
+        "incoming_msgs": 2.0,
+        "outgoing_msgs": 4.0,
+        "follow_up_count": 1.0,
+        "response_rate": 0.087,
+        "active_days": 2.0,
+        "days_since_last_interaction": 25.0,
+        "priority": "P4",
+        "priority_label": "P4 - Reaktivasi Berkala",
+        "action": "Kirim kampanye reaktivasi berkala dengan insentif comeback; arsipkan kontak apabila tetap tidak merespons.",
+        "reason": "Tidak ada interaksi aktif dalam periode terbaru."
+      }
+    ],
+    "rfm_benchmark": {
+      "rule_description": "Recency: days_since_last_interaction (<=7 tinggi, <=14 sedang, >14 rendah); Frequency: outgoing_msgs (>=35 tinggi, >=12 sedang, <12 rendah); Engagement: response_rate (>=0.70 tinggi, >=0.40 sedang, <0.40 rendah).",
+      "rfm_silhouette": 0.562625855000933,
+      "ari_vs_kmeans": 0.8753182409387557,
+      "nmi_vs_kmeans": 0.8641704170428474,
+      "rfm_counts": {
+        "Moderate-Engagement": 218,
+        "High-Engagement / Fresh Lead": 157,
+        "High Outreach, Low Response": 119,
+        "Dormant / Inactive": 92
+      },
+      "contingency": {
+        "High-Engagement / Fresh Lead": {
+          "High-Engagement / Fresh Lead": 154,
+          "Moderate-Engagement": 7,
+          "High Outreach, Low Response": 0,
+          "Dormant / Inactive": 0
+        },
+        "Moderate-Engagement": {
+          "High-Engagement / Fresh Lead": 3,
+          "Moderate-Engagement": 195,
+          "High Outreach, Low Response": 0,
+          "Dormant / Inactive": 0
+        },
+        "High Outreach, Low Response": {
+          "High-Engagement / Fresh Lead": 0,
+          "Moderate-Engagement": 6,
+          "High Outreach, Low Response": 119,
+          "Dormant / Inactive": 0
+        },
+        "Dormant / Inactive": {
+          "High-Engagement / Fresh Lead": 0,
+          "Moderate-Engagement": 10,
+          "High Outreach, Low Response": 0,
+          "Dormant / Inactive": 92
+        }
+      }
+    },
+    "kpi": {
+      "silhouette_target": 0.25,
+      "ari_target": 0.8,
+      "silhouette": 0.6188156084522837,
+      "ari_mean": 1.0,
+      "passed": true
+    },
+    "selected_k_lambda_note": "K terpilih = argmax Silhouette Coefficient pada rentang K=2..7; K elbow dilaporkan sebagai verifikasi titik infleksi inertia."
+  },
+  "experiment_c": {
+    "n_test_contacts": 219,
+    "n_true_sales_test_contacts": 88,
+    "n_true_nonsales_test_contacts": 131,
+    "n_predicted_sales_contacts": 86,
+    "n_contacts_segmented": 86,
+    "n_missing_feature_contacts": 0,
+    "false_negatives": 4,
+    "false_positives": 2,
+    "false_negative_rate": 0.045454545454545456,
+    "false_positive_rate": 0.015267175572519083,
+    "contamination_rate": 0.023255813953488372,
+    "selected_share_of_test_contacts": 0.3926940639269406,
+    "true_sales_recall_contact_level": 0.9545454545454546,
+    "silhouette_b_full": 0.6188156084522837,
+    "silhouette_c": 0.6288824016857492,
+    "ari_b_vs_c_on_true_sales": 1.0,
+    "persona_agreement_on_true_sales": 1.0,
+    "contingency_b_vs_c_on_true_sales": {
+      "Dormant / Inactive": {
+        "Dormant / Inactive": 13,
+        "High Outreach, Low Response": 0,
+        "High-Engagement / Fresh Lead": 0,
+        "Moderate-Engagement": 0
+      },
+      "High Outreach, Low Response": {
+        "Dormant / Inactive": 0,
+        "High Outreach, Low Response": 13,
+        "High-Engagement / Fresh Lead": 0,
+        "Moderate-Engagement": 0
+      },
+      "High-Engagement / Fresh Lead": {
+        "Dormant / Inactive": 0,
+        "High Outreach, Low Response": 0,
+        "High-Engagement / Fresh Lead": 32,
+        "Moderate-Engagement": 0
+      },
+      "Moderate-Engagement": {
+        "Dormant / Inactive": 0,
+        "High Outreach, Low Response": 0,
+        "High-Engagement / Fresh Lead": 0,
+        "Moderate-Engagement": 26
+      }
+    },
+    "centroid_shift_scaled_l2_by_persona": {
+      "High-Engagement / Fresh Lead": 0.21850143278381867,
+      "Moderate-Engagement": 0.18698040441362765,
+      "High Outreach, Low Response": 0.11163825734205174,
+      "Dormant / Inactive": 0.1335923997291785
+    },
+    "mean_centroid_shift_scaled_l2": 0.16267812356716913,
+    "share_b": {
+      "High-Engagement / Fresh Lead": 0.2747440273037542,
+      "Moderate-Engagement": 0.3378839590443686,
+      "High Outreach, Low Response": 0.2133105802047781,
+      "Dormant / Inactive": 0.1740614334470989
+    },
+    "share_c": {
+      "High-Engagement / Fresh Lead": 0.37209302325581395,
+      "Moderate-Engagement": 0.313953488372093,
+      "High Outreach, Low Response": 0.1511627906976744,
+      "Dormant / Inactive": 0.16279069767441862
+    },
+    "share_shift_pp": {
+      "High-Engagement / Fresh Lead": 9.734899595205976,
+      "Moderate-Engagement": -2.3930470672275552,
+      "High Outreach, Low Response": -6.21477895071037,
+      "Dormant / Inactive": -1.1270735772680285
+    },
+    "k_selected": 4,
+    "caveat": "Kontak false positive (non-sales yang diprediksi sales) memperoleh profil engagement bayangan dari data/intermediate/nonsales_engagement_shadow.csv semata-mata untuk mengukur sensitivitas kontaminasi klaster pada Eksperimen C."
+  },
+  "kpi_summary": {
+    "intent_macro_f1_hard_test": {
+      "value": 0.974937343358396,
+      "target": 0.8,
+      "passed": true
+    },
+    "intent_sales_recall_hard_test": {
+      "value": 1.0,
+      "target": 0.85,
+      "passed": true
+    },
+    "segmentation_silhouette": {
+      "value": 0.6188156084522837,
+      "target": 0.25,
+      "passed": true
+    },
+    "segmentation_ari_mean": {
+      "value": 1.0,
+      "target": 0.8,
+      "passed": true
+    },
+    "overall_passed": true
+  }
+}

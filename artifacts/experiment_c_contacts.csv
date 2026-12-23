@@ -1,0 +1,87 @@
+contact_id,true_contact_intent,predicted_intents,predicted_sales,max_sales_prob,n_sessions,true_is_sales,feature_source,incoming_msgs,outgoing_msgs,follow_up_count,response_rate,active_days,days_since_last_interaction,cluster_c,persona_c,priority_c,persona_b
+C00003,sales,sales,True,0.9577968156935747,1,True,ground_truth_sales,22.0,18.0,6.0,0.515,9.0,8.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00007,sales,sales,True,0.9903274714496644,1,True,ground_truth_sales,12.0,66.0,10.0,0.152,5.0,12.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C00046,sales,sales,True,0.9679163308598054,1,True,ground_truth_sales,5.0,56.0,12.0,0.322,10.0,10.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C00053,loker,sales,True,0.9444347692045776,2,False,nonsales_shadow,0.0,0.0,2.0,0.18,2.0,24.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00056,sales,sales,True,0.979559626557769,3,True,ground_truth_sales,46.0,61.0,7.0,0.85,20.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00060,sales,sales,True,0.99021919854561,1,True,ground_truth_sales,25.0,21.0,5.0,0.634,9.0,10.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00085,sales,sales,True,0.9834097671777581,2,True,ground_truth_sales,26.0,16.0,4.0,0.584,13.0,9.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00088,sales,sales,True,0.967030091398581,1,True,ground_truth_sales,3.0,3.0,0.0,0.036,0.0,24.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00094,sales,sales,True,0.9857119392031762,3,True,ground_truth_sales,26.0,21.0,2.0,0.585,12.0,10.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00098,sales,sales,True,0.983993137990101,1,True,ground_truth_sales,2.0,5.0,1.0,0.0,3.0,26.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00107,sales,sales,True,0.9746483738052745,2,True,ground_truth_sales,20.0,21.0,5.0,0.523,10.0,9.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00147,sales,sales,True,0.9883839252311605,2,True,ground_truth_sales,2.0,5.0,2.0,0.075,3.0,30.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00150,sales,sales,True,0.9898581547758368,3,True,ground_truth_sales,52.0,53.0,6.0,0.88,19.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00179,sales,sales,True,0.982346296700349,2,True,ground_truth_sales,52.0,46.0,7.0,0.842,22.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00182,sales,sales,True,0.984562612698868,3,True,ground_truth_sales,25.0,16.0,3.0,0.657,13.0,9.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00188,sales,sales,True,0.9862735018490408,2,True,ground_truth_sales,56.0,52.0,5.0,0.783,18.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00207,sales,sales,True,0.9884388986399827,3,True,ground_truth_sales,26.0,24.0,4.0,0.647,10.0,12.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00209,sales,sales,True,0.9854391653782645,1,True,ground_truth_sales,51.0,41.0,5.0,0.839,27.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00212,sales,sales,True,0.9857186789542531,2,True,ground_truth_sales,20.0,16.0,3.0,0.488,10.0,11.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00244,sales,sales,True,0.9918589998008122,2,True,ground_truth_sales,11.0,54.0,13.0,0.263,8.0,10.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C00256,sales,sales,True,0.9853410026054815,2,True,ground_truth_sales,53.0,47.0,8.0,0.871,22.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00260,sales,sales,True,0.9817558766559724,2,True,ground_truth_sales,34.0,48.0,6.0,0.874,25.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00274,sales,sales,True,0.985698245941195,2,True,ground_truth_sales,9.0,49.0,12.0,0.16,9.0,12.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C00301,sales,sales,True,0.9892842464910411,2,True,ground_truth_sales,4.0,51.0,10.0,0.187,10.0,7.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C00314,sales,sales,True,0.9865647888221725,3,True,ground_truth_sales,,15.0,5.0,0.49,11.0,12.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00318,sales,sales,True,0.9728368429474559,1,True,ground_truth_sales,56.0,34.0,5.0,0.91,16.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00326,sales,sales,True,0.9878335871114388,3,True,ground_truth_sales,57.0,46.0,5.0,0.889,23.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00327,sales,sales,True,0.9773017102286273,2,True,ground_truth_sales,60.0,43.0,7.0,0.799,22.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00346,sales,sales,True,0.9885700081733234,3,True,ground_truth_sales,59.0,36.0,6.0,0.892,20.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00347,sales,sales,True,0.9876340063091154,3,True,ground_truth_sales,57.0,54.0,5.0,0.945,21.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00361,sales,sales,True,0.9820348999092398,2,True,ground_truth_sales,64.0,45.0,6.0,0.785,20.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00375,sales,sales,True,0.975139083658889,3,True,ground_truth_sales,2.0,4.0,1.0,0.109,2.0,21.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00391,sales,sales,True,0.9839178448556568,2,True,ground_truth_sales,46.0,40.0,6.0,0.818,25.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00451,sales,sales,True,0.9889131967287593,3,True,ground_truth_sales,19.0,19.0,4.0,0.607,12.0,11.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00466,sales,sales,True,0.9828627671572621,2,True,ground_truth_sales,21.0,21.0,3.0,0.615,12.0,14.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00493,sales,sales,True,0.9731402782922949,3,True,ground_truth_sales,28.0,17.0,,0.604,12.0,10.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00521,sales,sales,True,0.9922232785042123,2,True,ground_truth_sales,63.0,39.0,4.0,0.875,23.0,0.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00535,sales,sales,True,0.9829334068549417,2,True,ground_truth_sales,3.0,5.0,1.0,0.034,0.0,28.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00539,sales,sales,True,0.9672527719017397,1,True,ground_truth_sales,55.0,36.0,8.0,0.869,23.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00550,sales,sales,True,0.9733816218880573,1,True,ground_truth_sales,20.0,13.0,3.0,0.511,10.0,9.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00621,sales,sales,True,0.9909349601515531,3,True,ground_truth_sales,3.0,4.0,3.0,,3.0,30.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00649,sales,sales,True,0.9793698445981,2,True,ground_truth_sales,72.0,39.0,6.0,0.921,24.0,4.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00652,sales,sales,True,0.9847928034166072,3,True,ground_truth_sales,13.0,68.0,10.0,0.171,7.0,10.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C00661,sales,sales,True,0.9865493277830534,2,True,ground_truth_sales,25.0,23.0,4.0,0.653,14.0,8.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00671,sales,sales,True,0.993753330689804,1,True,ground_truth_sales,23.0,23.0,2.0,0.537,12.0,10.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00680,sales,sales,True,0.9836151282098357,3,True,ground_truth_sales,64.0,44.0,7.0,0.979,26.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00682,sales,sales,True,0.9862481490140601,3,True,ground_truth_sales,25.0,20.0,4.0,0.664,13.0,6.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00696,sales,sales,True,0.9839771485734188,3,True,ground_truth_sales,22.0,14.0,3.0,,9.0,11.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00710,sales,sales,True,0.9866216858261163,2,True,ground_truth_sales,44.0,39.0,4.0,0.862,16.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00746,sales,sales,True,0.9865202025147415,3,True,ground_truth_sales,1.0,3.0,1.0,0.117,4.0,29.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00762,sales,sales,True,0.9795680737940885,2,True,ground_truth_sales,29.0,18.0,4.0,0.639,13.0,6.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00763,sales,sales,True,0.978843137100312,3,True,ground_truth_sales,23.0,21.0,6.0,0.676,11.0,9.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00772,sales,sales,True,0.9818832750541775,3,True,ground_truth_sales,55.0,61.0,6.0,0.837,24.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00829,sales,sales,True,0.9786795492245419,1,True,ground_truth_sales,4.0,4.0,0.0,0.139,2.0,26.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00853,sales,sales,True,0.9855567813559287,3,True,ground_truth_sales,55.0,51.0,,1.0,27.0,1.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00862,loker,sales,True,0.9785308416077841,2,False,nonsales_shadow,21.0,17.0,5.0,0.687,12.0,10.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C00887,sales,sales,True,0.9717864703653499,2,True,ground_truth_sales,0.0,4.0,2.0,0.121,2.0,26.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C00895,sales,sales,True,0.9783845191845395,2,True,ground_truth_sales,51.0,42.0,6.0,,16.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00909,sales,sales,True,0.9826877870420455,2,True,ground_truth_sales,8.0,49.0,11.0,0.134,8.0,14.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C00933,sales,sales,True,0.9675068173122695,2,True,ground_truth_sales,51.0,43.0,5.0,0.832,23.0,0.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00950,sales,sales,True,0.9840217347076194,2,True,ground_truth_sales,39.0,42.0,7.0,0.859,19.0,,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00978,sales,sales,True,0.9865202025147415,1,True,ground_truth_sales,53.0,41.0,,0.785,22.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C00984,sales,sales,True,0.9750542455356617,1,True,ground_truth_sales,63.0,47.0,6.0,0.875,28.0,4.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C01018,sales,sales,True,0.9786748341281838,2,True,ground_truth_sales,66.0,49.0,7.0,0.923,18.0,4.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C01026,sales,sales,True,0.9859900815460293,3,True,ground_truth_sales,62.0,37.0,5.0,0.824,27.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C01050,sales,sales,True,0.8150481314993591,1,True,ground_truth_sales,62.0,46.0,6.0,0.85,23.0,2.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C01054,sales,sales,True,0.9871717565337308,2,True,ground_truth_sales,20.0,13.0,4.0,0.701,11.0,11.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C01056,sales,sales,True,0.9922409668841992,2,True,ground_truth_sales,8.0,54.0,11.0,0.209,9.0,15.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C01065,sales,sales,True,0.963216856624793,3,True,ground_truth_sales,5.0,62.0,12.0,0.135,7.0,10.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C01071,sales,sales,True,0.9848019444944831,2,True,ground_truth_sales,24.0,24.0,3.0,0.486,10.0,11.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C01079,sales,sales,True,0.9269252397770787,1,True,ground_truth_sales,21.0,,3.0,0.593,10.0,9.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C01081,sales,sales,True,0.9853122032286104,2,True,ground_truth_sales,2.0,3.0,0.0,0.055,3.0,19.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C01082,sales,sales,True,0.9813676845317992,1,True,ground_truth_sales,3.0,6.0,1.0,0.094,1.0,28.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C01116,sales,sales,True,0.9897857864951396,2,True,ground_truth_sales,23.0,24.0,6.0,0.557,7.0,9.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C01239,sales,sales,True,0.9871800311573592,3,True,ground_truth_sales,62.0,42.0,8.0,0.877,18.0,3.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C01246,sales,sales,True,0.9817140217705275,3,True,ground_truth_sales,7.0,50.0,13.0,0.193,,13.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C01261,sales,sales,True,0.9849006896677152,2,True,ground_truth_sales,19.0,17.0,5.0,0.636,12.0,11.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C01287,sales,sales,True,0.985426502089263,3,True,ground_truth_sales,,3.0,0.0,0.099,1.0,22.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C01322,sales,sales,True,0.9876966089622911,1,True,ground_truth_sales,57.0,61.0,7.0,0.797,23.0,4.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C01334,sales,sales,True,0.9897812411487964,2,True,ground_truth_sales,3.0,52.0,9.0,0.136,6.0,7.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C01337,sales,sales,True,0.9889400230351132,2,True,ground_truth_sales,49.0,49.0,6.0,0.926,21.0,1.0,0,High-Engagement / Fresh Lead,P1,High-Engagement / Fresh Lead
+C01355,sales,sales,True,0.9783845191845395,2,True,ground_truth_sales,,51.0,10.0,0.165,7.0,10.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C01361,sales,sales,True,0.9905578578093067,3,True,ground_truth_sales,25.0,19.0,4.0,0.664,9.0,8.0,3,Moderate-Engagement,P2,Moderate-Engagement
+C01370,sales,sales,True,0.9921465842325347,2,True,ground_truth_sales,2.0,3.0,0.0,0.068,2.0,26.0,1,Dormant / Inactive,P4,Dormant / Inactive
+C01439,sales,sales,True,0.989270892550337,2,True,ground_truth_sales,5.0,38.0,13.0,0.253,10.0,10.0,2,"High Outreach, Low Response",P3,"High Outreach, Low Response"
+C01441,sales,sales,True,0.9810683653262764,1,True,ground_truth_sales,20.0,25.0,4.0,0.559,16.0,8.0,3,Moderate-Engagement,P2,Moderate-Engagement

@@ -1,0 +1,200 @@
+{
+  "passed": true,
+  "total_checks": 34,
+  "passed_checks": 34,
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "file_exists:sessions",
+      "passed": true,
+      "detail": "/Users/derispewsss/Projects/whatsapp-crm-dm/data/raw/sessions.csv"
+    },
+    {
+      "name": "file_exists:ambiguous_sessions",
+      "passed": true,
+      "detail": "/Users/derispewsss/Projects/whatsapp-crm-dm/data/raw/ambiguous_sessions.csv"
+    },
+    {
+      "name": "file_exists:contact_engagement",
+      "passed": true,
+      "detail": "/Users/derispewsss/Projects/whatsapp-crm-dm/data/raw/contact_engagement.csv"
+    },
+    {
+      "name": "file_exists:hard_test",
+      "passed": true,
+      "detail": "/Users/derispewsss/Projects/whatsapp-crm-dm/data/raw/hard_test.csv"
+    },
+    {
+      "name": "schema_columns:sessions",
+      "passed": true,
+      "detail": "expected=['session_id', 'contact_id', 'timestamp_start', 'first_message_text', 'intent_label'], actual=['session_id', 'contact_id', 'timestamp_start', 'first_message_text', 'intent_label']"
+    },
+    {
+      "name": "schema_columns:ambiguous_sessions",
+      "passed": true,
+      "detail": "expected=['session_id', 'contact_id', 'first_message_text', 'ground_truth_intent'], actual=['session_id', 'contact_id', 'first_message_text', 'ground_truth_intent']"
+    },
+    {
+      "name": "schema_columns:contact_engagement",
+      "passed": true,
+      "detail": "expected=['contact_id', 'incoming_msgs', 'outgoing_msgs', 'follow_up_count', 'response_rate', 'active_days', 'days_since_last_interaction'], actual=['contact_id', 'incoming_msgs', 'outgoing_msgs', 'follow_up_count', 'response_rate', 'active_days', 'days_since_last_interaction']"
+    },
+    {
+      "name": "schema_columns:hard_test",
+      "passed": true,
+      "detail": "expected=['sample_id', 'message_text', 'true_intent'], actual=['sample_id', 'message_text', 'true_intent']"
+    },
+    {
+      "name": "sessions:no_null",
+      "passed": true,
+      "detail": "semua kolom wajib terisi"
+    },
+    {
+      "name": "sessions:unique_session_id",
+      "passed": true,
+      "detail": "n_sessions=3000, n_unique=3000"
+    },
+    {
+      "name": "sessions:class_labels_valid",
+      "passed": true,
+      "detail": "labels=['general', 'loker', 'magang', 'sales']"
+    },
+    {
+      "name": "sessions:total_sessions_~3000",
+      "passed": true,
+      "detail": "n_sessions=3000, target=3000"
+    },
+    {
+      "name": "sessions:timestamp_valid",
+      "passed": true,
+      "detail": "rentang=2026-01-01 01:07:12 s.d. 2026-03-31 22:45:04"
+    },
+    {
+      "name": "sessions:1_to_3_sessions_per_contact",
+      "passed": true,
+      "detail": "min=1, max=3, n_contacts=1460"
+    },
+    {
+      "name": "sessions:consistent_contact_intent",
+      "passed": true,
+      "detail": "setiap kontak memiliki satu label intent dominan (tidak ada kebocoran label)"
+    },
+    {
+      "name": "sessions:class_distribution",
+      "passed": true,
+      "detail": "actual={'sales': 0.4, 'general': 0.28, 'loker': 0.17, 'magang': 0.15}, expected~{'sales': 0.4, 'general': 0.28, 'loker': 0.17, 'magang': 0.15}"
+    },
+    {
+      "name": "ambiguous:no_null",
+      "passed": true,
+      "detail": "semua kolom wajib terisi"
+    },
+    {
+      "name": "ambiguous:unique_session_id",
+      "passed": true,
+      "detail": "n_rows=80"
+    },
+    {
+      "name": "ambiguous:labels_valid",
+      "passed": true,
+      "detail": "labels=['general', 'loker', 'magang', 'sales']"
+    },
+    {
+      "name": "ambiguous:min_rows",
+      "passed": true,
+      "detail": "n_rows=80"
+    },
+    {
+      "name": "engagement:unique_contact_id",
+      "passed": true,
+      "detail": "n_rows=586"
+    },
+    {
+      "name": "engagement:contact_id_no_null",
+      "passed": true,
+      "detail": "contact_id wajib terisi"
+    },
+    {
+      "name": "engagement:numeric_dtypes",
+      "passed": true,
+      "detail": "dtypes={'incoming_msgs': 'float64', 'outgoing_msgs': 'float64', 'follow_up_count': 'float64', 'response_rate': 'float64', 'active_days': 'float64', 'days_since_last_interaction': 'float64'}"
+    },
+    {
+      "name": "engagement:missing_rate_acceptable_for_imputation",
+      "passed": true,
+      "detail": "missing_rates={'incoming_msgs': 0.0154, 'outgoing_msgs': 0.0307, 'follow_up_count': 0.0324, 'response_rate': 0.0307, 'active_days': 0.0188, 'days_since_last_interaction': 0.0137}"
+    },
+    {
+      "name": "engagement:non_negative",
+      "passed": true,
+      "detail": "{'incoming_msgs': {'min': 0.0, 'max': 75.0}, 'outgoing_msgs': {'min': 0.0, 'max': 70.0}, 'follow_up_count': {'min': 0.0, 'max': 15.0}, 'response_rate': {'min': 0.0, 'max': 1.0}, 'active_days': {'min': 0.0, 'max': 30.0}, 'days_since_last_interaction': {'min': 0.0, 'max': 30.0}}"
+    },
+    {
+      "name": "engagement:response_rate_0_1",
+      "passed": true,
+      "detail": "rasio respons dalam [0, 1]"
+    },
+    {
+      "name": "engagement:active_days_0_30",
+      "passed": true,
+      "detail": "jendela observasi 30 hari"
+    },
+    {
+      "name": "engagement:days_since_0_30",
+      "passed": true,
+      "detail": "faktor recency dalam jendela 30 hari"
+    },
+    {
+      "name": "engagement:only_sales_contacts",
+      "passed": true,
+      "detail": "n_engagement=586, n_sales_contacts=586"
+    },
+    {
+      "name": "engagement:covers_all_sales_contacts",
+      "passed": true,
+      "detail": "seluruh kontak sales memiliki profil engagement"
+    },
+    {
+      "name": "hard_test:no_null",
+      "passed": true,
+      "detail": "semua kolom wajib terisi"
+    },
+    {
+      "name": "hard_test:unique_sample_id",
+      "passed": true,
+      "detail": "n_rows=40"
+    },
+    {
+      "name": "hard_test:labels_valid",
+      "passed": true,
+      "detail": "labels=['general', 'loker', 'magang', 'sales']"
+    },
+    {
+      "name": "hard_test:min_40_and_10_per_class",
+      "passed": true,
+      "detail": "n_rows=40, counts={'sales': 10, 'loker': 10, 'magang': 10, 'general': 10}"
+    }
+  ],
+  "summary": {
+    "n_sessions": 3000,
+    "n_contacts": 1460,
+    "n_sales_contacts": 586,
+    "class_distribution": {
+      "sales": 0.4,
+      "general": 0.28,
+      "loker": 0.17,
+      "magang": 0.15
+    },
+    "n_ambiguous": 80,
+    "n_engagement": 586,
+    "n_hard_test": 40,
+    "missing_rates_engagement": {
+      "incoming_msgs": 0.0154,
+      "outgoing_msgs": 0.0307,
+      "follow_up_count": 0.0324,
+      "response_rate": 0.0307,
+      "active_days": 0.0188,
+      "days_since_last_interaction": 0.0137
+    }
+  }
+}

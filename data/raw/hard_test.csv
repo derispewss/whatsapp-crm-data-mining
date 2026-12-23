@@ -1,0 +1,41 @@
+sample_id,message_text,true_intent
+H001,"Pagi kak, saya mau ambil produk yang kemarin diinfokan. Harganya masih sama?",sales
+H002,"Min, ready kan sepatu ukuran 42? Saya mau beli dua pasang",sales
+H003,"Halo, kalau order 50 pcs bisa dapat harga grosir gak?",sales
+H004,"Kak, saya sudah transfer ya buat pesanan kaos tadi. Tolong dicek",sales
+H005,"Minta katalog sama ongkir ke Bandung dong, saya minat yang warna hitam",sales
+H006,Bisa COD gak kak? Saya mau bayar di tempat buat produk ini,sales
+H007,Berapa duit satu set alat tulis ini? Saya butuh buat toko,sales
+H008,"Kak, produknya ada stok lagi gak? Mau pesan 3 aja",sales
+H009,"Saya mau jadi agen buat jual ulang, ada syarat jadi reseller gak?",sales
+H010,Promo bulan ini masih jalan? Saya mau checkout barang di keranjang,sales
+H011,"Permisi, saya lulusan SMK akuntansi. Lagi buka lowongan staff admin gak ya?",loker
+H012,"Halo kak, saya mau ngirim lamaran buat posisi kurir. Alamat emailnya di mana?",loker
+H013,"Min, saya dapet info kalau sini lagi hiring warehouse. Bener gak?",loker
+H014,"Saya mau wawancara besok buat kerja di bagian gudang, jam berapa ya?",loker
+H015,"Kak, apakah masih ada formasi untuk posisi kasir? Saya pengalaman 2 tahun",loker
+H016,"Selamat siang, saya mau daftar kerja jadi sopir. Syaratnya apa aja?",loker
+H017,HRD-nya bisa dihubungi lewat nomor ini gak? Saya baru kirim CV,loker
+H018,Saya lihat iklan rekrutmen di IG. Untuk penempatan Surabaya masih tersedia?,loker
+H019,"Kak, fresh graduate boleh apply posisi marketing?",loker
+H020,"Mau tanya, lowongan part time untuk mahasiswa? Saya kuliah sambil kerja",loker
+H021,"Halo, saya anak semester 5 butuh tempat buat PKL. Kapan pendaftaran dibuka?",magang
+H022,"Permisi, kampus saya minta surat balasan magang dari perusahaan ini",magang
+H023,"Kak, program internship batch depan buka gak? Saya mahasiswa informatika",magang
+H024,"Saya mau magang buat syarat wisuda, harus ngajuin apa dulu ya?",magang
+H025,"Min, ada slot praktik kerja lapangan untuk jurusan mesin?",magang
+H026,"Halo kak, saya sama temen mau magang di sini selama 3 bulan, bisa gak?",magang
+H027,Dosen pembimbing saya nyuruh cari tempat magang sebelum semester depan,magang
+H028,"Kak, pengajuan magang MBKM lewat kampus atau langsung ke perusahaan?",magang
+H029,Saya butuh tanda tangan pembimbing lapangan buat laporan magang,magang
+H030,Bisa minta info form pendaftaran PKL? Saya mahasiswa D3,magang
+H031,"Pagi, saya dari vendor cleaning service mau offer jasa kebersihan buat kantor",general
+H032,"Halo admin, invoice bulan Februari belum saya terima, bisa dikirim ulang?",general
+H033,"Kak, aplikasi CRM-nya down sejak pagi. Semua tim gak bisa akses",general
+H034,"Saya mau komplain, pesanan dari vendor kita salah kirim alamat",general
+H035,"Permisi, saya dari EO mau ajak sponsorship untuk acara gathering perusahaan",general
+H036,"Min, tolong reset password akun CRM untuk user baru, emailnya ada di bawah",general
+H037,"Halo, ada double charge di tagihan langganan bulan ini. Mohon dicek finance",general
+H038,"Kami dari media online mau kolaborasi konten dengan brand ini, siapa PIC-nya?",general
+H039,"Kak, mau lapor bug di halaman login. Tombol submit gak berfungsi",general
+H040,"Permisi, prosedur daftar vendor baru di perusahaan ini gimana ya?",general

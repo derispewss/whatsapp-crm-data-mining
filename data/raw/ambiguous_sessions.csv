@@ -1,0 +1,81 @@
+session_id,contact_id,first_message_text,ground_truth_intent
+AMB0001,AMBC0001,"Halo kak, saya mau tanya lowongan untuk posisi admin. Masih ada?",loker
+AMB0002,AMBC0002,"Permisi, saya lihat lowongan posisi sales di Instagram. Syaratnya apa saja?",loker
+AMB0003,AMBC0003,"Kak, apakah ada lowongan posisi marketing untuk lulusan baru?",loker
+AMB0004,AMBC0004,"Min, saya mau melamar posisi sales. Kirim CV ke mana ya?",loker
+AMB0005,AMBC0005,"Kak, apakah ada lowongan posisi customer service? Saya lulusan baru.",loker
+AMB0006,AMBC0006,"Halo min, saya mau tanya lowongan staff admin di cabang Semarang.",loker
+AMB0007,AMBC0007,"Permisi, saya lulusan D3 administrasi, ada formasi admin untuk penempatan Semarang?",loker
+AMB0008,AMBC0008,"Kak, saya mau lamar posisi admin. Syarat dan berkasnya apa saja?",loker
+AMB0009,AMBC0009,"Halo, saya dapet info rekrutmen admin dari teman. Masih dibuka?",loker
+AMB0010,AMBC0010,"Permisi kak, lowongan posisi admin untuk lulusan SMK masih ada?",loker
+AMB0011,AMBC0011,"Kak, saya mau apply posisi customer service. Pengalaman saya 2 tahun.",loker
+AMB0012,AMBC0012,"Halo, saya mau tanya lowongan posisi sales untuk penempatan Jakarta.",loker
+AMB0013,AMBC0013,"Selamat pagi, saya lihat lowongan staff admin di portal lowongan. Bisa apply via WhatsApp?",loker
+AMB0014,AMBC0014,"Permisi, apakah masih ada formasi admin untuk lulusan administrasi perkantoran?",loker
+AMB0015,AMBC0015,"Kak, saya pengalaman 2 tahun di marketing, apakah ada lowongan posisi marketing?",loker
+AMB0016,AMBC0016,"Halo kak, saya mau melamar posisi admin. Apa saja dokumen yang perlu dikirim?",loker
+AMB0017,AMBC0017,"Min, saya mau tanya info lowongan posisi sales admin. Masih dibuka?",loker
+AMB0018,AMBC0018,"Permisi, saya lihat iklan rekrutmen admin di IG. Batas akhirnya kapan?",loker
+AMB0019,AMBC0019,"Kak, lowongan posisi customer service untuk lulusan SMK masih dibuka?",loker
+AMB0020,AMBC0020,"Halo, saya mau tanya jadwal wawancara untuk posisi sales besok.",loker
+AMB0021,AMBC0021,"Kak, apakah ada program magang di bagian sales? Saya mahasiswa.",magang
+AMB0022,AMBC0022,"Permisi min, saya mahasiswa mau tanya slot magang untuk posisi marketing.",magang
+AMB0023,AMBC0023,"Halo, saya mahasiswa butuh tempat PKL di divisi admin. Apakah bisa?",magang
+AMB0024,AMBC0024,"Kak, saya mau internship di bagian sales selama 3 bulan. Syaratnya apa?",magang
+AMB0025,AMBC0025,"Permisi, saya mahasiswa D3 mau ajukan PKL ke bagian customer service.",magang
+AMB0026,AMBC0026,"Halo min, apakah perusahaan menerima magang untuk mahasiswa jurusan marketing?",magang
+AMB0027,AMBC0027,"Kak, saya mau tanya program magang batch 2 untuk mahasiswa semester 6.",magang
+AMB0028,AMBC0028,"Permisi, saya mahasiswa butuh tempat magang di divisi sales. Apakah bisa?",magang
+AMB0029,AMBC0029,"Halo kak, saya mahasiswa dan mau tanya program magang di bagian admin.",magang
+AMB0030,AMBC0030,"Kak, apakah ada slot magang untuk mahasiswa jurusan marketing?",magang
+AMB0031,AMBC0031,"Selamat pagi, saya mau ajukan praktik kerja lapangan di bagian sales.",magang
+AMB0032,AMBC0032,"Permisi kak, saya mahasiswa tingkat akhir cari tempat magang di divisi customer service.",magang
+AMB0033,AMBC0033,"Halo, saya mau minta tanda tangan laporan magang dari pembimbing lapangan.",magang
+AMB0034,AMBC0034,"Kak, kampus saya minta surat balasan magang. Apakah bisa dibantu?",magang
+AMB0035,AMBC0035,"Min, saya butuh 20 SKS magang, apakah bisa ditempatkan di divisi admin?",magang
+AMB0036,AMBC0036,"Permisi, saya mahasiswa dan mau tanya apakah bisa PKL di bagian admin?",magang
+AMB0037,AMBC0037,"Halo kak, saya mahasiswa dan mau tanya lowongan magang di divisi sales?",magang
+AMB0038,AMBC0038,"Kak, saya mahasiswa informatika semester 5, ada program magang di divisi marketing?",magang
+AMB0039,AMBC0039,"Permisi, saya mau ajukan proposal magang dari kampus untuk divisi marketing.",magang
+AMB0040,AMBC0040,"Halo min, saya mahasiswa dan butuh tempat magang di bagian sales. Ada slot?",magang
+AMB0041,AMBC0041,"Halo min, saya mau order untuk kantor, minta info harga grosir dong.",sales
+AMB0042,AMBC0042,"Kak, saya mau beli produk untuk perusahaan. Bisa kirim penawaran harga?",sales
+AMB0043,AMBC0043,"Permisi, saya dari vendor mau pesan 50 pcs untuk pengadaan barang kantor.",sales
+AMB0044,AMBC0044,"Kak, saya butuh katalog harga untuk pengadaan proyek. Bisa COD?",sales
+AMB0045,AMBC0045,"Halo, saya mau tanya harga satuan dan stok untuk kebutuhan kantor.",sales
+AMB0046,AMBC0046,"Permisi min, saya mau order 100 pcs kaos untuk seragam kantor. Ada diskon?",sales
+AMB0047,AMBC0047,"Kak, saya dari perusahaan mau beli produk ini untuk hadiah klien. Bisa kirim?",sales
+AMB0048,AMBC0048,"Halo, saya butuh penawaran harga untuk pembelian alat tulis kantor.",sales
+AMB0049,AMBC0049,"Permisi, saya mau beli produk untuk dijual lagi, minta penawaran produk dong.",sales
+AMB0050,AMBC0050,"Kak, saya mau pesan dalam jumlah banyak untuk kebutuhan proyek. Stok ada?",sales
+AMB0051,AMBC0051,"Halo min, saya mau beli untuk kantor cabang. Ongkirnya berapa?",sales
+AMB0052,AMBC0052,"Permisi, saya cari vendor katering untuk acara kantor. Bisa pesan untuk 100 orang?",sales
+AMB0053,AMBC0053,"Kak, saya mau tanya harga produk untuk pengadaan perusahaan. Bisa kirim katalog?",sales
+AMB0054,AMBC0054,"Halo, saya butuh transfer untuk pesanan 20 pcs, totalnya berapa?",sales
+AMB0055,AMBC0055,"Min, saya mau beli alat tulis untuk kebutuhan kantor. Ada stok?",sales
+AMB0056,AMBC0056,"Permisi kak, apakah bisa buat penawaran harga untuk pembelian 50 pcs?",sales
+AMB0057,AMBC0057,"Halo, saya mau order katering untuk rapat kantor besok pagi. Bisa?",sales
+AMB0058,AMBC0058,"Kak, saya dari toko mau beli grosir untuk dijual ulang, minta penawaran produk dong.",sales
+AMB0059,AMBC0059,"Permisi, saya mau pesan seragam karyawan untuk perusahaan. Bisa produksi 100 pcs?",sales
+AMB0060,AMBC0060,"Min, saya butuh katalog harga dan ongkir untuk pengadaan barang di Surabaya.",sales
+AMB0061,AMBC0061,"Permisi, saya dari vendor mau kirim penawaran harga produk ke perusahaan.",general
+AMB0062,AMBC0062,"Halo admin, saya dari vendor katering mau menawarkan jasa untuk acara kantor.",general
+AMB0063,AMBC0063,"Kak, saya mau tanya prosedur pengajuan vendor baru di perusahaan.",general
+AMB0064,AMBC0064,"Permisi min, saya mau kirim proposal kerja sama pengadaan barang untuk kantor.",general
+AMB0065,AMBC0065,"Halo, saya dari perusahaan mau menawarkan jasa konsultasi untuk tim sales.",general
+AMB0066,AMBC0066,"Kak admin, saya mau minta info tentang kerja sama sponsorship acara kampus.",general
+AMB0067,AMBC0067,"Selamat pagi, saya mau menanyakan prosedur rekrutmen vendor untuk perusahaan.",general
+AMB0068,AMBC0068,"Permisi, saya dari media partner mau ajak kolaborasi promosi produk.",general
+AMB0069,AMBC0069,"Halo min, saya mau tanya siapa PIC untuk pengadaan barang dan vendor.",general
+AMB0070,AMBC0070,"Kak, saya mau komplain soal tagihan produk bulan lalu.",general
+AMB0071,AMBC0071,"Permisi, saya dari EO mau mengajukan penawaran harga untuk event perusahaan.",general
+AMB0072,AMBC0072,"Halo, saya mau tanya prosedur pendaftaran vendor baru untuk pengadaan barang kantor.",general
+AMB0073,AMBC0073,"Kak admin, saya dari yayasan mau minta info kerja sama program magang.",general
+AMB0074,AMBC0074,"Permisi min, saya mau menawarkan jasa desain untuk kebutuhan branding produk.",general
+AMB0075,AMBC0075,"Halo, saya dari media online mau ajak kerja sama promosi untuk brand ini.",general
+AMB0076,AMBC0076,"Kak, saya dari vendor mau lapor bug di halaman login akun CRM perusahaan.",general
+AMB0077,AMBC0077,"Permisi, saya mau menanyakan tagihan produk bulan lalu yang belum dibayar.",general
+AMB0078,AMBC0078,"Halo admin, saya mau tanya prosedur pengajuan proposal magang untuk kerja sama kampus.",general
+AMB0079,AMBC0079,"Kak, saya dari vendor ATK mau kirim katalog harga untuk kebutuhan kantor.",general
+AMB0080,AMBC0080,"Permisi min, saya mau tanya jadwal meeting dengan tim sales untuk kerja sama.",general
