@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:40:59",
+  "generated_at": "2026-12-23T23:38:55",
   "architecture_reference_date": "2026-03-31 23:59:59",
   "dataset": {
     "n_sessions": 3000,
@@ -593,12 +593,12 @@
       }
     },
     "centroid_shift_scaled_l2_by_persona": {
-      "High-Engagement / Fresh Lead": 0.21850143278381867,
+      "High-Engagement / Fresh Lead": 0.2185014327838187,
       "Moderate-Engagement": 0.18698040441362765,
       "High Outreach, Low Response": 0.11163825734205174,
-      "Dormant / Inactive": 0.1335923997291785
+      "Dormant / Inactive": 0.13359239972917883
     },
-    "mean_centroid_shift_scaled_l2": 0.16267812356716913,
+    "mean_centroid_shift_scaled_l2": 0.1626781235671692,
     "share_b": {
       "High-Engagement / Fresh Lead": 0.2747440273037542,
       "Moderate-Engagement": 0.3378839590443686,
